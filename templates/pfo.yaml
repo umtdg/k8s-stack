@@ -18,8 +18,8 @@ spec:
         replicas: 1
         image:
           repository: umtdg/pfo
-          tag: latest
-          pullPolicy: Always
+          tag: "0.1.0"
+          pullPolicy: IfNotPresent
         port: 8080
         config:
           SPRING_JPA_HIBERNATE_DDL_AUTO: validate
@@ -38,9 +38,6 @@ spec:
     server: https://kubernetes.default.svc
     namespace: default
   syncPolicy:
-    automated:
-      prune: true
-      selfHeal: true
     syncOptions:
       - ServerSideApply=true
     retry:
