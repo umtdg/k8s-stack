@@ -19,7 +19,7 @@ spec:
         image:
           repository: umtdg/pfo
           tag: "0.1.0"
-          pullPolicy: IfNotPresent
+          pullPolicy: Always
         port: 8080
         config:
           SPRING_JPA_HIBERNATE_DDL_AUTO: validate
